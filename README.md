@@ -6,3 +6,4 @@ The voice is computer generated.
 - اسوۂ حسنہ (`uswa-e-hasna/`), 161 chapters
 - شرح رباعیات قلندر بابا اولیاءؒ (`sharah-rubaiyat/`), 86 chapters
 - پیراسائیکالوجی سے مسائل کا حل (`parapsychology-se-masail-ka-hal/`), 16 chapters
+- چشمِ ما روشن دلِ ما شاد (`chashm-e-ma-roshan/`), 50 chapters
