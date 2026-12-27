@@ -4,3 +4,4 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - اسوۂ حسنہ (`uswa-e-hasna/`), 161 chapters
+- شرح رباعیات قلندر بابا اولیاءؒ (`sharah-rubaiyat/`), 86 chapters
