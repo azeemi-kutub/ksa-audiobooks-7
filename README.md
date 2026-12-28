@@ -3,6 +3,7 @@
 Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the books can be read and heard.
 The voice is computer generated.
 
+- کلر تھراپی (`color-therapy/`), 86 chapters
 - اسوۂ حسنہ (`uswa-e-hasna/`), 161 chapters
 - شرح رباعیات قلندر بابا اولیاءؒ (`sharah-rubaiyat/`), 86 chapters
 - پیراسائیکالوجی سے مسائل کا حل (`parapsychology-se-masail-ka-hal/`), 16 chapters
